@@ -60,7 +60,7 @@ a{
       align-self: center;
       overflow: hidden;
       &.mobile {
-        width: 60%;
+        width: 20vw;
         overflow: visible;
       }
     }
@@ -159,25 +159,4 @@ a{
     margin-top: 16px;
   }
 
-}
-
-@media (max-width: 768px) {
-  #intro {
-    padding-bottom: 0px;
-  }
-  .project-list {
-    .project {
-      flex: 1 1 100%;
-      padding: 24px;
-      height: 320px;
-      .project-name {
-        font-size: 20px;
-      }
-    }
-  }
-  .tech {
-    #tech-title {
-      font-size: 32px;
-    }
-  }
 }

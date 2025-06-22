@@ -38,7 +38,7 @@ body {
 }
 
 .container {
-  padding: 100px 12vw;
+  padding: 100px 10vw;
   width: 100%;
 }
 
@@ -74,7 +74,7 @@ body {
 }
 
 .footer {
-  font-size: 16px;
+  font-size: 14px;
   margin: 80px 24px;
 }
 .footer::before {
@@ -113,35 +113,13 @@ ol {
 .group div {
   flex: 1;
 }
-.group .sm {
-  width: 30%;
-}
-.group .lg {
-  width: 60%;
-}
 
-@media (max-width: 1000px) {
-  .group.pp {
-    flex-direction: column;
-  }
-  .group.pp > div {
-    margin-left: 0;
-    margin-right: 0;
-  }
-  .group.pp > div.left {
-    margin-bottom: -30px;
-  }
-}
-@media (max-width: 768px) {
+@media (max-width: 1024px) {
   .group {
     flex-direction: column;
   }
-  .group > div {
-    margin-left: 0;
-    margin-right: 0;
-  }
-  .group > div.left {
-    margin-bottom: -30px;
+  .group img {
+    width: 80% !important;
   }
 }
 a {
@@ -199,7 +177,7 @@ a {
   overflow: hidden;
 }
 .project-list .project .product_image.mobile {
-  width: 60%;
+  width: 20vw;
   overflow: visible;
 }
 
@@ -287,23 +265,6 @@ a {
 }
 #pswblock #submit {
   margin-top: 16px;
-}
-
-@media (max-width: 768px) {
-  #intro {
-    padding-bottom: 0px;
-  }
-  .project-list .project {
-    flex: 1 1 100%;
-    padding: 24px;
-    height: 320px;
-  }
-  .project-list .project .project-name {
-    font-size: 20px;
-  }
-  .tech #tech-title {
-    font-size: 32px;
-  }
 }
 
 /*# sourceMappingURL=index.css.map */

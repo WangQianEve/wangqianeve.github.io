@@ -53,7 +53,7 @@ body {
 }
 
 .container {
-  padding: 100px 12vw;
+  padding: 100px 10vw;
   width: 100%;
 }
 
@@ -95,7 +95,7 @@ body {
   &::before {
     content: 'Designed & Developed by Mia Wang 😉';
   }
-  font-size: 16px;
+  font-size: 14px;
   margin: 80px 24px;
 }
 
@@ -128,92 +128,15 @@ ol {
   justify-content: space-between;
   align-items: start;
   gap: 50px;
-  div {
-    flex:1;
-  }
-
-  .sm {
-    width: 30%;
-  }
-
-  .lg {
-    width: 60%;
-  }
+  div {flex:1;}
 }
 
-@media (max-width: 1000px) {
-  .group.pp {
-    flex-direction: column;
 
-    > div {
-      margin-left: 0;
-      margin-right: 0;
-
-      &.left {
-        margin-bottom: -30px;
-      }
-    }
-  }
-}
-
-@media (max-width: 768px) {
+@media (max-width: 1024px) {
   .group {
     flex-direction: column;
-
-    > div {
-      margin-left: 0;
-      margin-right: 0;
-
-      &.left {
-        margin-bottom: -30px;
-      }
+    img {
+      width: 80% !important;
     }
   }
 }
-
-//.navbar {
-//  position: fixed;
-//  height: 50px;
-//  width: 100%;
-//  padding: 0 50px;
-//  z-index: 1;
-//  display: flex;
-//  align-items: center;
-//  background-color: black;
-//  color: white;
-//
-//  // menu
-//  .navList {
-//    text-transform: uppercase;
-//    font-size: 16px;
-//    font-weight: 400;
-//    display: flex;
-//    flex-grow: 1;
-//    justify-content: flex-start;
-//    gap: 32px;
-//
-//    .pg-btn {
-//      opacity: 0.5;
-//      &:hover, &.active {
-//        opacity: 1;
-//      }
-//    }
-//  }
-//
-//  // back
-//  &.project-navbar {
-//    width: 44px;
-//    height: 44px;
-//    left: 0px;
-//    margin: 16px;
-//    padding: 0 0 0 4px;
-//    border-radius: 50px;
-//    justify-content: center;
-//    background-color: #f6f6f6;
-//    color: black;
-//    div {
-//      font-size: 16px;
-//    }
-//  }
-//
-//}

@@ -10,6 +10,7 @@ $page-padding: 10vw;
   .tabs {
     display: flex;
     flex-direction: column;
+    width: 240px;
 
     .tab-title {
       text-transform: uppercase;
@@ -55,6 +56,20 @@ $page-padding: 10vw;
 
 }
 
+.back {
+  position: fixed;
+  top: 24px;
+  left: 24px;
+  z-index: 1;
+  background-color: #f6f6f6;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
 .banner {
   width: 100%;
   background-color: #f6f6f6;
@@ -63,20 +78,23 @@ $page-padding: 10vw;
   .project-content {
     display: flex;
     flex-direction: column;
-    top: max(15vw, 150px);
+    width: 50vw;
     left: 10vw;
+    top: 150px;
     gap: 50px;
 
     .project-name {
       font-size: 50px;
       font-weight: 900;
       color: black;
+      transition-delay: 150ms;
     }
 
     .project-detail {
       font-size: 22px;
       font-weight: 300;
       color: black;
+      transition-delay: 300ms;
     }
 
     .highlight {
@@ -84,27 +102,11 @@ $page-padding: 10vw;
       padding: 0 4px;
     }
 
-  }
-
-  > img {
-    width: 100%;
-    height: 48vw;
-    min-height: 500px;
-    object-fit: cover;
-  }
-
-  &.dark-bg {
-    background-color: black;
-
-    .project-content {
-      .project-name {
-        color: white;
-      }
-
-      .project-detail {
-        color: white;
-      }
+    .project-image {
+      object-fit: contain;
+      position:absolute;
     }
+
   }
 
 }
@@ -134,40 +136,6 @@ $page-padding: 10vw;
 
 }
 
-.section-title {
-  align-self: flex-start;
-  display: flex;
-  width: 100%;
-  margin: 150px 0 50px 0;
-  position: relative;
-  left: -5%;
-
-  .line {
-    left: -100%;
-    width: 100%;
-    border-top: 1px solid black;
-    position: absolute;
-    top: 24px;
-  }
-
-  .section-index {
-    font-size: 40px;
-    font-family: "Playfair Display", "Georgia", serif;
-    font-weight: 700;
-    color: $primary-color;
-    padding: 0 15px;
-    position: relative;
-    top: -14px;
-  }
-
-  .section-name {
-    font-size: 30px;
-    font-weight: 400;
-    color: black;
-    text-transform: uppercase;
-  }
-}
-
 .large-title {
   font-size: 32px;
   font-weight: 900;
@@ -183,15 +151,6 @@ $page-padding: 10vw;
   font-weight: 700;
   text-transform: uppercase;
   padding: 60px 0 20px 0;
-
-  .line {
-    width: 100%;
-    margin-left: 40px;
-    border-top: 0.5px solid $primary-color;
-    position: relative;
-    top: 16px;
-    opacity: 0.5;
-  }
 }
 
 .demo-mobile {
@@ -224,149 +183,16 @@ $page-padding: 10vw;
     font-size: 16px;
     margin-top: -3px;
   }
-
-  &.decision {
-    background-color: $secondary-color-light;
-    padding: 50px;
-
-    .title {
-      font-weight: 700;
-      font-size: 18px;
-      padding-bottom: 20px;
-
-      span {
-        color: $primary-color;
-      }
-    }
-
-    .content {
-      padding-bottom: 20px;
-    }
-  }
 }
 
-.summary-card {
-  // position
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-items: center;
-  // sizing
-  padding: 100px 15%;
-  margin: 50px 0;
-  background-color: black;
-  // text
-  color: white;
-  font-size: 22px;
-  font-weight: 400;
-  text-align: center;
-
-  .title {
-    color: $primary-color;
-    text-transform: uppercase;
-    margin-bottom: 15px;
-    font-size: 18px;
-    font-weight: 700;
-  }
-
-  &.design-principle {
-    padding: 100px 10%;
-
-    .details {
-      // left align
-      align-self: stretch;
-      text-align: left;
-      font-size: 18px;
-      margin: 5px 0;
-      // two parts
-      display: flex;
-      flex-direction: row;
-
-      .item {
-        width: 50px;
-        flex-shrink: 0;
-        font-size: 26px;
-        margin-top: -5px;
-      }
-    }
-  }
-}
-
-.menu {
-  position: fixed;
-  left: 0;
-  top: 32vh;
-
-  &:hover {
-    .menu-item {
-      .content {
-        opacity: 1;
-      }
-    }
-  }
-
-  &.invisible {
-    display: none;
-  }
-
-  .menu-item {
-    display: flex;
-    opacity: .3;
-    font-size: 16px;
-    height: 50px;
-    margin-left: 40px;
-
-    .line {
-      &::before {content: '•'};
-      width: 35px;
-      margin-right: 10px;
-      text-align: right;
-      font-weight: 700;
-      position: relative;
-    }
-
-    .content {
-      opacity: 0;
-    }
-
-    &.active {
-      opacity: 1;
-      color: $primary-color;
-
-      .line {
-        border-color: $primary-color;
-      }
-    }
-
-    &:hover {
-      .line {
-        width: 40px;
-      }
-    }
-  }
-}
-
-@media (max-width: 766px) {
-  .intro-card {
-    .details {
-      flex-direction: column;
-    }
-  }
-  .menu {
-    display: none;
-  }
-  .block.decision {
-    padding: 25px;
-  }
+@media (max-width: 1024px) {
   .banner {
-    img {
-      opacity: .3;
-    }
-
     .project-content {
-      top: max(15vw, 150px) !important;
-      left: 10vw !important;
-      max-width: 80% !important;
+      width: 100%;
+      .project-image {
+        position: inherit;
+        width: 80% !important;
+      }
     }
   }
 }
