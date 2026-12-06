@@ -2,175 +2,223 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="robots" content="noindex, nofollow">
     <title>Mia Wang</title>
     <link rel="icon" href="images/favicon.png"/>
     <link href="https://fonts.googleapis.com/css?family=Lato:100,300,400,700,900&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Cinzel:700,500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Cinzel:700,500,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.0/jquery.min.js"></script>
     <link href="css/index.css" rel="stylesheet" type="text/css">
     <link href="css/shared.css" rel="stylesheet" type="text/css">
-    <script src="js/scroll.js"></script>
+    <link href="css/home.css" rel="stylesheet" type="text/css">
 </head>
 
-<body>
+<body class="home">
 
-<div id="intro" class="container">
-    <img class="fadein" src="images/favicon.png" style="width: 64px"/>
-    <div class="fadein" style="transition-delay: 150ms; font-size: 70px;font-weight:700;"> Mia Wang </div>
-    <div class="fadein" style="font-size: 22px; transition-delay: 350ms;font-weight:500;"> Product Designer </div>
-</div>
+<!-- TODO: point Info at the about page once it exists -->
+<nav class="h-switch h-in" style="--d: 0" aria-label="Site">
+    <span class="h-switch-thumb" aria-hidden="true"></span>
+    <a href="#" class="on" aria-current="page">Work</a>
+    <a href="#">Info</a>
+</nav>
 
-<div class="project-list container">
-    <a class="project" href="projects/ttaca.html" id="p6">
-        <div class="project-info">
-            <img class="company" src="../images/TikTok/TikTokLogo.png"/>
-            <div class="project-time">| 2024</div>
+<header class="h-intro">
+    <div class="h-brand h-in" style="--d: 0">
+        <img src="images/favicon.png" alt="Mia Wang seal"/>
+        <span>Mia Wang</span>
+    </div>
+    <div class="h-intro-text">
+        <h1 class="h-in" style="--d: 1">Staff designer leading TikTok E-Commerce Ads. <span class="h-prev">Previously at J.P. Morgan and Lutron.</span></h1>
+        <p class="h-in" style="--d: 2"><mark>8 years</mark> shipping large, complex products end-to-end. 1 year designing and building with <mark>Claude</mark>. Engineer by training with a focus on <mark>interaction technology</mark>.</p>
+    </div>
+</header>
+
+<main class="h-main">
+
+    <!-- Hero projects. TODO: add case study links; images are placeholders -->
+    <article class="h-hero h-reveal">
+        <div class="h-hero-text">
+            <div class="h-org"><img src="images/TikTok/TikTokLogo.png" alt="TikTok"/><i></i><span>2026 – now</span></div>
+            <h2>Sales Max</h2>
+            <p class="h-desc">Redefined TikTok's e-commerce ads from zero, through simplicity, performance, and intelligence.</p>
+            <dl class="h-meta">
+                <dt>Role</dt><dd>Design lead</dd>
+                <dt>Scope</dt><dd>Assets, Reporting</dd>
+                <dt>Process</dt><dd>Prototyped end to end with Claude</dd>
+                <dt>Status</dt><dd>MVP launched</dd>
+            </dl>
+            <a href="#" class="h-btn">View case study<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10"/><path d="M9 4l4 4-4 4"/></svg></a>
         </div>
-        <div class="project-name">Ad Creatives for Commerce</div>
-        <img class="product_image" src="../images/TikTok/Creative/laptop.png"/>
-    </a>
+        <a href="#" class="h-panel" aria-label="Sales Max case study"><img src="images/TikTok/Creative/laptop.png" alt="Sales Max"/></a>
+    </article>
 
-    <a href="projects/tteff.html" class="project" id="p5">
-        <div class="project-info">
-            <img class="company" src="../images/TikTok/TikTokLogo.png"/>
-            <div class="project-time">| 2023</div>
-        </div>
-        <div class="project-name">Campaign Setup Efficiency</div>
-        <img class="product_image" src="../images/TikTok/Efficiency/banner.png"/>
-    </a>
-
-    <a href="projects/ttamm.html" class="project" id="p4">
-        <div class="project-info">
-            <img class="company" src="../images/TikTok/TikTokLogo.png"/>
-            <div class="project-time">| 2022</div>
-        </div>
-        <div class="project-name">Mobile Ad Manager Redesign</div>
-        <img class="product_image mobile" src="../images/TikTok/MobileLite/phone.png"/>
-    </a>
-
-    <a href="projects/jpmwp.html" class="project" id="p3">
-        <div class="project-info">
-            <img class="company" src="../images/JPM/JPMLogo.png"/>
-            <div class="project-time">| 2022</div>
-        </div>
-        <div class="project-name">Wealth Plan for Private Clients</div>
-        <img class="product_image" src="../images/JPM/banner.png"/>
-    </a>
-
-    <a href="projects/ltatv.html" class="project" id="p2">
-        <div class="project-info">
-            <img class="company" src="../images/lutron/LutronLogo.png"/>
-            <div class="project-time">| 2021</div>
-        </div>
-        <div class="project-name">Smart Devices Activation</div>
-        <img class="product_image" src="../images/lutron/pj_activation_design.png"/>
-    </a>
-
-    <a href="projects/ltrin.html" class="project" id="p1">
-        <div class="project-info">
-            <img class="company" src="../images/lutron/LutronLogo.png"/>
-            <div class="project-time">| 2020</div>
-        </div>
-        <div class="project-name">Smart Lights x Home Security</div>
-        <img class="product_image mobile" src="../images/lutron/pj_ring_design.png"/>
-    </a>
-
-</div>
-
-<div class="tech container">
-    <div id="tech-title"> More experiences in tech </div>
-    <div style="opacity: 0.6">Coming from a computer science background, I have always been passionate about technology. See below some of my experiences beyond product design.</div>
-
-    <div class="title"> Interaction Technology </div>
-    <div class="more-projects">
-        <div>
-            <div class="media">
-                <img src="./images/technical/ksi.webp"/>
+    <article class="h-hero h-reveal">
+        <div class="h-hero-text">
+            <div class="h-org"><img src="images/TikTok/TikTokLogo.png" alt="TikTok"/><i></i><span>2025 – 2026</span></div>
+            <h2>Catalog Ads</h2>
+            <p class="h-desc">Made Catalog Ads the default for e-commerce advertisers, through enhancements across the journey.</p>
+            <dl class="h-meta">
+                <dt>Role</dt><dd>Design lead of 4 designers<br>Set the end-to-end vision across 5 partner design teams</dd>
+                <dt>Scope</dt><dd>Onboarding, catalog creation, catalog quality, ad creation</dd>
+            </dl>
+            <div class="h-stats">
+                <div><b>13% → 72%</b><span>Catalog Ads penetration</span></div>
+                <div><b>6</b><span>design teams on one direction</span></div>
             </div>
-            <div>Invisible touchpad via computer vision</div>
-            <p>Carnegie Mellon University</p>
-            <p>2017 Research Paper</p>
+            <a href="#" class="h-btn">View case study<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10"/><path d="M9 4l4 4-4 4"/></svg></a>
         </div>
-        <div>
-            <div class="media">
-                <img src="./images/technical/forceboard.webp"/>
-            </div>
-            <div>Pressure-based typing w/ Google Glass</div>
-            <p>Tsinghua University</p>
-            <p>2017 Research Paper | Published on ACM CHI</p>
+        <a href="#" class="h-panel" aria-label="Catalog Ads case study"><img src="images/TikTok/Creative/laptop.png" alt="Catalog Ads"/></a>
+    </article>
+
+    <section class="h-more" aria-label="More projects">
+        <div class="h-grid">
+            <a href="projects/ttaca.html" class="h-card h-reveal">
+                <div class="h-org"><img src="images/TikTok/TikTokLogo.png" alt="TikTok"/><i></i><span>2024</span></div>
+                <h3>Ad Creatives for Commerce</h3>
+                <div class="h-result"><b>10x</b> active creatives per advertiser</div>
+                <img class="h-thumb" src="images/TikTok/Creative/laptop.png" alt="Ad Creatives for Commerce screens"/>
+            </a>
+            <a href="projects/tteff.html" class="h-card h-reveal">
+                <div class="h-org"><img src="images/TikTok/TikTokLogo.png" alt="TikTok"/><i></i><span>2023</span></div>
+                <h3>Campaign Setup Efficiency</h3>
+                <div class="h-result"><b>2.7x</b> faster ad creation</div>
+                <img class="h-thumb" src="images/TikTok/Efficiency/banner.png" alt="Campaign Setup Efficiency screens"/>
+            </a>
+            <a href="projects/ttamm.html" class="h-card h-reveal">
+                <div class="h-org"><img src="images/TikTok/TikTokLogo.png" alt="TikTok"/><i></i><span>2022</span></div>
+                <h3>Mobile Ad Manager Redesign</h3>
+                <div class="h-result"><b>2.3x</b> user engagement</div>
+                <img class="h-thumb narrow" src="images/TikTok/MobileLite/phone.png" alt="Mobile Ad Manager Redesign screens"/>
+            </a>
+            <a href="projects/jpmwp.html" class="h-card h-reveal">
+                <div class="h-org"><img src="images/JPM/JPMLogo.png" alt="J.P. Morgan"/><i></i><span>2022</span></div>
+                <h3>Wealth Plan for Private Clients</h3>
+                <img class="h-thumb" src="images/JPM/banner.png" alt="Wealth Plan for Private Clients screens"/>
+            </a>
+            <a href="projects/ltatv.html" class="h-card h-reveal">
+                <div class="h-org"><img src="images/lutron/LutronLogo.png" alt="Lutron"/><i></i><span>2021</span></div>
+                <h3>Smart Devices Activation</h3>
+                <img class="h-thumb" src="images/lutron/pj_activation_design.png" alt="Smart Devices Activation screens"/>
+            </a>
+            <a href="projects/ltrin.html" class="h-card h-reveal">
+                <div class="h-org"><img src="images/lutron/LutronLogo.png" alt="Lutron"/><i></i><span>2020</span></div>
+                <h3>Smart Lights x Home Security</h3>
+                <img class="h-thumb narrow" src="images/lutron/pj_ring_design.png" alt="Smart Lights x Home Security screens"/>
+            </a>
         </div>
-        <div>
-            <div class="media">
-                <img src="./images/technical/gca.webp"/>
-            </div>
-            <div>Animate with hands using leap motion</div>
-            <p>Tsinghua University</p>
-            <p>2016 Research Project</p>
+    </section>
+</main>
+
+<section class="h-dark" data-filter="selected">
+    <div class="h-dark-head h-reveal">
+        <h2 class="h-section-title">Engineering &amp; student designs</h2>
+        <div class="h-chips" role="tablist">
+            <button type="button" class="on" data-filter="selected">Selected (6)</button>
+            <button type="button" data-filter="engineering">All engineering (6)</button>
+            <button type="button" data-filter="student">All student design (8)</button>
         </div>
     </div>
+    <div class="h-dgrid">
+        <!-- data-group: eng / stu; data-sel marks cards shown under "Selected" -->
+        <a href="./technical-projects/engineering_IndexSense.html" class="h-dcard popup-trigger" data-group="eng" data-sel>
+            <span class="t" title="Air-touchpad via camera">Air-touchpad via camera</span>
+            <span class="s" title="Carnegie Mellon University">Carnegie Mellon University</span>
+            <span class="s" title="2017 Research Paper">2017 Research Paper</span>
+            <div class="h-dthumb"><img src="https://i.ytimg.com/vi/rwL-Jm4Gv-s/sddefault.jpg" alt="Index Sense demo frame"/><span class="h-tags"><span class="tag t-pub">Published</span></span></div>
+        </a>
+        <a href="./technical-projects/engineering_Forceboard.html" class="h-dcard popup-trigger" data-group="eng" data-sel>
+            <span class="t" title="Pressure-type w/ Google Glass">Pressure-type w/ Google Glass</span>
+            <span class="s" title="Tsinghua University">Tsinghua University</span>
+            <span class="s" title="2017 Research Paper | Published on ACM CHI">2017 Research Paper | Published on ACM CHI</span>
+            <div class="h-dthumb"><img src="https://i.ytimg.com/vi/88Rb_X1pPW8/maxresdefault.jpg" alt="Forceboard demo frame"/><span class="h-tags"><span class="tag t-pub">Published</span></span></div>
+        </a>
+        <a href="./technical-projects/engineering_GestureControlledAnimation.html" class="h-dcard popup-trigger" data-group="eng" data-sel>
+            <span class="t" title="Animate with gesture">Animate with gesture</span>
+            <span class="s" title="Tsinghua University">Tsinghua University</span>
+            <span class="s" title="2016 Research Project">2016 Research Project</span>
+            <div class="h-dthumb"><img src="./images/technical/gca.webp" alt="Gesture-controlled animation"/><span class="h-tags"><span class="tag t-ix">Interaction Technology</span></span></div>
+        </a>
+        <a href="./technical-projects/engineering_SpeechExplosion.html" class="h-dcard popup-trigger" data-group="eng">
+            <span class="t" title="Voice-interactive installation">Voice-interactive installation</span>
+            <span class="s" title="Exhibition at an AI company">Exhibition at an AI company</span>
+            <span class="s" title="Engineering Project">Engineering Project</span>
+            <div class="h-dthumb"><video muted playsinline loop preload="metadata"><source src="./images/technical/SpeechExplosion-full.mp4#t=0.1" type="video/mp4"></video><span class="h-tags"><span class="tag t-ix">Interaction Technology</span></span></div>
+        </a>
+        <a href="./technical-projects/engineering_PointCloudLabeling.html" class="h-dcard popup-trigger" data-group="eng">
+            <span class="t" title="Auto-driving pointcloud labeling">Auto-driving pointcloud labeling</span>
+            <span class="s" title="Pony.AI">Pony.AI</span>
+            <span class="s" title="2017 Software Engineer Intern">2017 Software Engineer Intern</span>
+            <div class="h-dthumb"><video muted playsinline loop preload="metadata"><source src="./images/technical/Labeling-full.mp4#t=0.1" type="video/mp4"></video><span class="h-tags"><span class="tag t-pat">Patented</span></span></div>
+        </a>
+        <a href="./technical-projects/engineering_Jitters.html" class="h-dcard popup-trigger" data-group="eng">
+            <span class="t" title="Mobile Jitter Evaluator">Mobile Jitter Evaluator</span>
+            <span class="s" title="Tsinghua University">Tsinghua University</span>
+            <span class="s" title="Thesis Project">Thesis Project</span>
+            <div class="h-dthumb"><video muted playsinline loop preload="metadata"><source src="./images/technical/Jitters-full.mp4#t=0.1" type="video/mp4"></video><span class="h-tags"><span class="tag t-ix">Interaction Technology</span></span></div>
+        </a>
 
-    <div class="title"> AI & Voice </div>
-    <div class="more-projects">
-        <div>
-            <div class="media">
-                <img src="./images/technical/Labeling.webp"/>
-            </div>
-            <div>Pointcloud Labeling for Auto-driving</div>
-            <p>Pony.AI</p>
-            <p>2017 Software Engineer Intern</p>
+        <a href="./technical-projects/voice_beauty-plus.html" class="h-dcard" data-group="stu" data-sel>
+            <span class="t" title="Makeup Voice Assistant for Blind People">Makeup Voice Assistant for Blind People</span>
+            <span class="s" title="Carnegie Mellon University">Carnegie Mellon University</span>
+            <span class="s" title="2019 Alexa Day Competition 2nd place">2019 Alexa Day Competition 2nd place</span>
+            <div class="h-dthumb"><img src="./images/cmu/alexa.webp" alt="Makeup voice assistant"/><span class="h-tags"><span class="tag t-voice">Voice Design</span><span class="tag t-prize">Prize Winner</span></span></div>
+        </a>
+        <a href="./technical-projects/app_venmo.html" class="h-dcard" data-group="stu" data-sel>
+            <span class="t" title="AI-Adapted Transaction Experience">AI-Adapted Transaction Experience</span>
+            <span class="s" title="Carnegie Mellon University">Carnegie Mellon University</span>
+            <span class="s" title="2019 Class Project">2019 Class Project</span>
+            <div class="h-dthumb"><img src="./images/cmu/venmo.webp" alt="AI-adapted transaction screens"/><span class="h-tags"><span class="tag t-ai">Adaptive AI</span></span></div>
+        </a>
+        <a href="./technical-projects/finance_liquidnet.html" class="h-dcard" data-group="stu" data-sel>
+            <span class="t" title="Alert System for Institutional Traders">Alert System for Institutional Traders</span>
+            <span class="s" title="Carnegie Mellon University x Liquidnet">Carnegie Mellon University x Liquidnet</span>
+            <span class="s" title="2019 Capstone Project">2019 Capstone Project</span>
+            <div class="h-dthumb"><img src="./images/cmu/liquidnet.webp" alt="Trader alert system"/><span class="h-tags"><span class="tag t-fin">Alert design</span></span></div>
+        </a>
+        <div class="h-dcard" data-group="stu">
+            <span class="t" title="Themed Experience at Airport">Themed Experience at Airport</span>
+            <span class="s" title="Carnegie Mellon University">Carnegie Mellon University</span>
+            <span class="s" title="2018 Class Project">2018 Class Project</span>
+            <div class="h-dthumb"><img src="./images/cmu/airport.webp" alt="Airport themed experience"/><span class="h-tags"><span class="tag t-svc">Service Design</span></span></div>
         </div>
-        <div>
-            <div class="media">
-                <img src="./images/cmu/alexa.webp"/>
-            </div>
-            <div>Makeup Voice Assistant for Blind People</div>
-            <p>Carnegie Mellon University</p>
-            <p>2019 Alexa Day Competition 3rd place</p>
+        <div class="h-dcard" data-group="stu">
+            <span class="t" title="3D Modeling">3D Modeling</span>
+            <span class="s" title="Personal">Personal</span>
+            <span class="s" title="2019">2019</span>
+            <div class="h-dthumb split"><video muted playsinline loop preload="metadata"><source src="images/play/3d-building.mp4#t=0.1" type="video/mp4"></video><img src="./images/play/3d-room.webp" alt="3D room model"/><span class="h-tags"><span class="tag t-3d">3D</span></span></div>
         </div>
-        <div>
-            <div class="media">
-                <img src="./images/cmu/aimage-quiz.webp"/>
-            </div>
-            <div>Explanable AI Game Design</div>
-            <p>Carnegie Mellon University</p>
-            <p>2019 Research Project</p>
+        <a href="./technical-projects/smarthome_energy-saving-smarthome.html" class="h-dcard" data-group="stu">
+            <span class="t" title="Energy-saving Smart Home">Energy-saving Smart Home</span>
+            <span class="s" title="Design Challenge">Design Challenge</span>
+            <span class="s" title="Solo, 16 hours">Solo, 16 hours</span>
+            <div class="h-dthumb"><img src="./images/play/energy-saving-home.webp" alt="Energy-saving smart home screens"/><span class="h-tags"><span class="tag t-home">Smart Home</span></span></div>
+        </a>
+        <a href="./technical-projects/app_brandeis.html" class="h-dcard" data-group="stu">
+            <span class="t" title="Mobile Privacy Manager">Mobile Privacy Manager</span>
+            <span class="s" title="Carnegie Mellon University">Carnegie Mellon University</span>
+            <span class="s" title="2019 Research Project | DARPA">2019 Research Project | DARPA</span>
+            <div class="h-dthumb"><img src="./images/cmu/brandeis.webp" alt="Mobile privacy manager screens"/><span class="h-tags"><span class="tag t-priv">Privacy</span></span></div>
+        </a>
+        <div class="h-dcard" data-group="stu">
+            <span class="t" title="Explainable AI Game Design">Explainable AI Game Design</span>
+            <span class="s" title="Carnegie Mellon University">Carnegie Mellon University</span>
+            <span class="s" title="2019 Research Project">2019 Research Project</span>
+            <div class="h-dthumb"><img src="./images/cmu/aimage-quiz.webp" alt="Explainable AI game"/><span class="h-tags"><span class="tag t-game">Game Design</span><span class="tag t-xai">Explainable AI</span></span></div>
         </div>
     </div>
+</section>
 
-    <div class="title"> 3D & Spatial Experience</div>
-    <div class="more-projects">
-        <div>
-            <div class="media">
-                <video muted autoplay onmouseenter="this.play()">
-                    <source src="images/play/3d-building.mp4" type="video/mp4">
-                </video>
-            </div>
-            <div>3D Modeling</div>
-            <p>Personal</p>
-            <p>2019</p>
-        </div>
-        <div>
-            <div class="media">
-                <img src="./images/play/3d-room.webp"/>
-            </div>
-            <div>3D Modeling</div>
-            <p>Personal</p>
-            <p>2019</p>
-        </div>
-        <div>
-            <div class="media">
-                <img src="./images/cmu/airport.webp"/>
-            </div>
-            <div>Themed Experience at Airport</div>
-            <p>Carnegie Mellon University</p>
-            <p>2018 Class Project</p>
-        </div>
+<footer class="h-footer">Designed &amp; Developed by Mia Wang</footer>
+
+<div id="project-popup" role="dialog" aria-modal="true" aria-label="Project details">
+    <div class="popup-panel">
+        <button class="popup-close" type="button" aria-label="Close"><span class="material-icons">close</span></button>
+        <div class="popup-body"></div>
     </div>
 </div>
-
-<div class="footer"></div>
+<script src="js/project-popup.js"></script>
+<script src="js/home.js"></script>
 
 </body>
 </html>
